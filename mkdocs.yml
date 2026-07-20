@@ -1,0 +1,9 @@
+site_name: Dokumentasi MikroTik
+theme:
+  name: material
+  palette:
+    scheme: slate # Ini untuk membuat tema gelap (Dark Mode)
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences # Ini yang membuat kotak kode keren
