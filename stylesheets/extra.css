@@ -232,3 +232,13 @@ html {
   display: none !important;
 }
 
+/* Force-hide footer meta on all viewports (fixes mobile rendering) */
+.md-footer .md-footer-meta {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
