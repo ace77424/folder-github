@@ -226,3 +226,9 @@ html {
     font-size: 1.5rem;
   }
 }
+
+/* Hide Material for MkDocs attribution in footer */
+.md-footer .md-footer-meta .md-copyright {
+  display: none !important;
+}
+
